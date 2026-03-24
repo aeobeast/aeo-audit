@@ -1,0 +1,40 @@
+{
+  "name": "@aeobeast/aeo-audit",
+  "version": "0.1.0",
+  "description": "Programmatic AEO/GEO audit engine — 83 rules across 7 categories, per-platform AI visibility scores, llms.txt generator. Powers aeobeast.co.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "aeo", "geo", "seo", "ai-search", "llms-txt", "citability",
+    "perplexity", "chatgpt", "claude", "gemini", "answer-engine-optimization"
+  ],
+  "author": "aeobeast.co",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aeobeast/aeo-audit"
+  },
+  "homepage": "https://aeobeast.co",
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
